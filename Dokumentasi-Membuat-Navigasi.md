@@ -1,3 +1,4 @@
+## **MUHAMMAD IMAM AKBAR / KELAS TEKWEB B / KELAS PRAKTIKUM TEKWEB F**
 1. buka localhost 4200
   via cmd : cd tekwebimam
             ng server
@@ -28,10 +29,15 @@
 ![student](https://user-images.githubusercontent.com/62318068/78134591-9b4ae480-744a-11ea-9a84-74d2cd2c2666.PNG)
 15. ini pada html teacher
 ![teacher](https://user-images.githubusercontent.com/62318068/78134601-9e45d500-744a-11ea-9824-028fbedb98a4.PNG)
-16. dan ini hasilnya 
+16. dan ini hasilnya pada halaman pages/home
+![home1](https://user-images.githubusercontent.com/62318068/78137184-16ae9500-744f-11ea-8aa3-f1cf6b83d47c.PNG)
+17. pada halaman pages/student
+![student1](https://user-images.githubusercontent.com/62318068/78137191-18785880-744f-11ea-87f0-e924b8cc11c0.PNG)
+18. pada halaman pages/teacher
+![teacher1](https://user-images.githubusercontent.com/62318068/78137200-1adab280-744f-11ea-83ae-000f318d8ed7.PNG)
+19 pada halaman navigasi
+![navbar](https://user-images.githubusercontent.com/62318068/78137246-2d54ec00-744f-11ea-8d39-80a8d3e74f02.PNG)
 
-
-8.pada halaman pages / home
 
 
  
