@@ -4,7 +4,7 @@
             ng server
 2. buka chrome/ mozila : localhost4200
 3. buka folder kita coding menggunakan sublime / notepad++
-4. saya gunakan submlime text
+4. saya gunakan sublime text
 5. buka folder nya tekwebimam
 6. open folder di sublime file app/halaman utama.html
 7.coding nya begini pada halaman utama.html with design boostrap
@@ -35,7 +35,7 @@
 ![student1](https://user-images.githubusercontent.com/62318068/78137191-18785880-744f-11ea-87f0-e924b8cc11c0.PNG)
 18. pada halaman pages/teacher
 ![teacher1](https://user-images.githubusercontent.com/62318068/78137200-1adab280-744f-11ea-83ae-000f318d8ed7.PNG)
-19 pada halaman navigasi
+19. pada halaman navigasi
 ![navbar](https://user-images.githubusercontent.com/62318068/78137246-2d54ec00-744f-11ea-8d39-80a8d3e74f02.PNG)
 
 
